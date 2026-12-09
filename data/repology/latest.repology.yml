@@ -65,6 +65,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: frogmouth
+  visiblename: frogmouth
+  version: 0.9.1
+  origversion: null
+  status: outdated
+  summary: Markdown browser for your terminal
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: frogmouth
   visiblename: frogmouth
